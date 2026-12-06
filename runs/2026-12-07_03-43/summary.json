@@ -1,0 +1,24 @@
+{
+  "device_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "epochs": 296,
+  "batch_size": 256,
+  "lr": 0.1,
+  "params": 11173962,
+  "best_val_acc": 0.9535999894142151,
+  "best_epoch": 277,
+  "train_time": "0h57m15s",
+  "test_accuracy": 0.9501000046730042,
+  "test_loss": 0.251282373046875,
+  "per_class_accuracy": {
+    "airplane": 0.962,
+    "automobile": 0.979,
+    "bird": 0.926,
+    "cat": 0.894,
+    "deer": 0.964,
+    "dog": 0.902,
+    "frog": 0.968,
+    "horse": 0.972,
+    "ship": 0.968,
+    "truck": 0.966
+  }
+}

@@ -1,0 +1,12 @@
+# Environments
+.venv/
+__pycache__/
+
+# Dataset (downloaded automatically by train.py)
+data/
+
+# Model checkpoints: too big for GitHub
+*.pt
+
+# Editor settings (contain local paths)
+.vscode/

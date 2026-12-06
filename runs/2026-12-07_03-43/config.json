@@ -1,0 +1,13 @@
+{
+  "minutes": 60,
+  "batch_size": 256,
+  "lr": 0.1,
+  "width": 64,
+  "data_dir": "data",
+  "out": "runs",
+  "resume": null,
+  "smoke": false,
+  "seed": 0,
+  "total_epochs": 296,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}
